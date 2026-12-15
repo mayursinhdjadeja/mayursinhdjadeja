@@ -1,0 +1,76 @@
+{
+  "username": "mayursinhdjadeja",
+  "name": "Mayursinh D Jadeja",
+  "accent": "#7dd3fc",
+  "roles": [
+    "Frontend Developer",
+    "BCA Student",
+    "Open Source Enthusiast"
+  ],
+  "chips": [
+    "@mayursinhdjadeja",
+    "Learning in Public"
+  ],
+  "headlines": [
+    "Building my skills, one project at a time.",
+    "Exploring Web Development, Java and Python.",
+    "Learning, building and contributing to open source."
+  ],
+  "about": "I'm Mayursinh D Jadeja, a BCA student passionate about programming and software development. I'm currently exploring frontend web development, Java, Python and database management. I enjoy learning new technologies, building practical projects and improving my problem-solving skills. This GitHub profile is where I share my coding journey, experiments, practice projects and open-source contributions.",
+  "now": "Learning frontend development, practicing Java and SQL, exploring Python and building projects.",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "Mayursinh D Jadeja",
+      "url": "https://www.linkedin.com/in/mayursinh-d-jadeja-324307375/"
+    },
+    {
+      "kind": "website",
+      "label": "GitHub",
+      "handle": "mayursinhdjadeja",
+      "url": "https://github.com/mayursinhdjadeja"
+    }
+  ],
+  "work_subtitle": "my projects, experiments and coding journey",
+    "projects": [
+    {
+      "repo": "Grow-With-Us",
+      "description": "SEM-1 mini project built with HTML for an interactive web experience.",
+      "language": "HTML",
+      "language_color": "#e34c26"
+    },
+    {
+      "repo": "Smart-Project-Planner",
+      "description": "Java-based application to plan and manage smart projects efficiently.",
+      "language": "Java",
+      "language_color": "#b07219"
+    },
+    {
+      "repo": "MCQ_Based_Examination_System",
+      "description": "JavaScript web application for conducting MCQ-based examinations.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    },
+        {
+      "repo": "CLIENT-PROJECT",
+      "description": "Freelance client project for ResinArt by H and J, built with TypeScript.",
+      "language": "TypeScript",
+      "language_color": "#3178c6"
+    }
+  ],
+  "tools": [
+    "html",
+    "css",
+    "js",
+    "ts",
+    "react",
+    "tailwind",
+    "java",
+    "py",
+    "mysql",
+    "git",
+    "github",
+    "vscode"
+  ]
+}
